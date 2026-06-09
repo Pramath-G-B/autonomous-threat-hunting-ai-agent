@@ -1,0 +1,16 @@
+timestamp,source,severity,event_type,message
+2023-10-25 10:00:00,auth,INFO,login_success,User admin successfully logged in from 192.168.1.50
+2023-10-25 10:05:00,system,INFO,service_start,Service sshd started successfully
+2023-10-25 10:10:00,network,WARNING,connection_timeout,Connection timed out to 10.0.0.5 port 80
+2023-10-25 10:15:00,auth,ERROR,login_failed,Failed login attempt for user root from 203.0.113.45
+2023-10-25 10:15:02,auth,ERROR,login_failed,Failed login attempt for user root from 203.0.113.45
+2023-10-25 10:15:04,auth,ERROR,login_failed,Failed login attempt for user root from 203.0.113.45
+2023-10-25 10:15:06,auth,CRITICAL,login_failed,Failed login attempt for user root from 203.0.113.45 - Possible Brute Force
+2023-10-25 10:20:00,system,INFO,disk_space,Disk usage at 45%
+2023-10-25 10:25:00,network,INFO,dns_query,Resolved google.com to 142.250.190.46
+2023-10-25 10:30:00,system,CRITICAL,unauthorized_access,Unauthorized process /tmp/miner executed by user nobody
+2023-10-25 10:31:00,network,CRITICAL,outbound_traffic,High volume outbound traffic on port 4444 to 198.51.100.22
+2023-10-25 10:35:00,auth,INFO,logout,User admin logged out
+2023-10-25 10:36:00,system,INFO,cron,Cron job backup.sh executed successfully
+2023-10-25 10:40:00,network,INFO,dhcp,DHCP lease renewed for interface eth0
+2023-10-25 10:45:00,auth,INFO,login_success,User jsmith successfully logged in from 192.168.1.101

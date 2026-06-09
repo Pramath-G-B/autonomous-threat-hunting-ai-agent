@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+pydantic-settings
+scikit-learn
+sentence-transformers
+requests
+python-multipart
+pandas
+numpy

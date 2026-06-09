@@ -1,0 +1,27 @@
+timestamp,source,severity,event_type,message
+2026-06-09 18:00:00,auth,ERROR,login_failed,Failed login attempt for user admin from 203.0.113.45
+2026-06-09 18:00:10,auth,ERROR,login_failed,Failed login attempt for user admin from 203.0.113.45
+2026-06-09 18:00:20,auth,ERROR,login_failed,Failed login attempt for user admin from 203.0.113.45
+2026-06-09 18:00:30,auth,ERROR,login_failed,Failed login attempt for user admin from 203.0.113.45
+2026-06-09 18:00:40,auth,CRITICAL,brute_force_detected,Multiple failed logins detected from 203.0.113.45 targeting admin account
+
+2026-06-09 18:05:00,system,CRITICAL,unauthorized_access,Unauthorized process /tmp/xmrig executed by user nobody
+2026-06-09 18:05:10,system,CRITICAL,malware_detected,Suspicious crypto miner activity detected on host workstation-01
+2026-06-09 18:05:20,system,WARNING,file_modification,System binary /usr/bin/ssh modified unexpectedly
+
+2026-06-09 18:10:00,network,WARNING,port_scan,Port scan detected from 198.51.100.22 against internal subnet
+2026-06-09 18:10:15,network,WARNING,port_scan,Port scan detected from 198.51.100.22 against internal subnet
+2026-06-09 18:10:30,network,CRITICAL,reconnaissance,Host 198.51.100.22 scanned 240 ports within 60 seconds
+
+2026-06-09 18:15:00,network,CRITICAL,outbound_traffic,Large outbound transfer to 185.220.101.1 on port 4444
+2026-06-09 18:15:20,network,CRITICAL,possible_exfiltration,Potential data exfiltration detected to 185.220.101.1
+
+2026-06-09 18:20:00,auth,INFO,login_success,User admin successfully logged in from 192.168.1.50
+2026-06-09 18:20:05,auth,CRITICAL,privilege_escalation,User guest escalated privileges to root
+2026-06-09 18:20:15,auth,CRITICAL,persistence,New administrator account backup_admin created
+
+2026-06-09 18:25:00,network,INFO,dns_query,Resolved google.com to 142.250.190.46
+2026-06-09 18:25:10,network,WARNING,dns_tunnel,Suspicious DNS tunneling activity detected for domain data-transfer.example
+
+2026-06-09 18:30:00,system,CRITICAL,ransomware_activity,Mass file encryption activity detected in /shared/docs
+2026-06-09 18:30:20,system,CRITICAL,shadow_copy_deleted,Volume shadow copies deleted unexpectedly
